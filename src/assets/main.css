@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+/* Global Tailwind v4 entry point. */
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* 새 feature 폴더도 실행 중인 Vite 서버에서 즉시 스캔한다. */
+@source "../features";
+
+@import "./css/theme.css";
+@import "./css/base.css";
+@import "./css/utilities.css";
+@import "./css/vendors/map.css";
