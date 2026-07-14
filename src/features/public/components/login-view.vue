@@ -2,6 +2,8 @@
 import LoginForm from '@/features/public/components/login-form.vue'
 import LoginInfoFooter from '@/features/public/components/login-info-footer.vue'
 import { LOGIN_BRAND_NAME } from '@/features/public/constants/login'
+
+const loginBackgroundImage = `url('${import.meta.env.BASE_URL}login.webp')`
 </script>
 
 <template>
@@ -30,9 +32,10 @@ import { LOGIN_BRAND_NAME } from '@/features/public/constants/login'
     </div>
 
     <div
-      class="min-w-0 flex-1 bg-hw-gray-darker bg-[url('/login.webp')] bg-cover bg-center bg-no-repeat max-[880px]:hidden"
+      class="min-w-0 flex-1 bg-hw-gray-darker bg-cover bg-center bg-no-repeat max-[880px]:hidden"
       role="img"
       aria-label="한화오션에코텍 조선소 전경"
+      :style="{ backgroundImage: loginBackgroundImage }"
     />
   </div>
 </template>

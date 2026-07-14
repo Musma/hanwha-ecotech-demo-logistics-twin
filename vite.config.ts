@@ -5,6 +5,7 @@ import vue from '@vitejs/plugin-vue'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
+  base: '/hanwha-ecotech-demo-logistics-twin/',
   plugins: [vue(), tailwindcss()],
   resolve: {
     alias: {
